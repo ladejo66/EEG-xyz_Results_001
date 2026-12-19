@@ -1,0 +1,34 @@
+{
+  "institutionName": "University of Lagos",
+  "departmentName": "Department of Electrical and Electronics Engineering",
+  "logoPath": "",
+  "brandPrimary": "#0759a6",
+  "brandAccent": "#e7eef7",
+  "pageTitle": "Examination Results Portal",
+  "courses": [
+    {
+      "id": "eeg825",
+      "courseCode": "EEG825",
+      "courseTitle": "Examination Results",
+      "academicSession": "2026/2027",
+      "semester": "First Semester",
+      "examinationType": "Main Examination",
+      "examiner": "Prof. Sunday ADETONA",
+      "examinerTitle": "Course Examiner",
+      "workbook": "data/courses/eeg825.xlsx",
+      "worksheet": "Sheet2",
+      "lookupColumn": "Matric No",
+      "resultColumns": [
+        { "key": "Matric No", "label": "Matric No" },
+        { "key": "Name", "label": "Name" },
+        { "key": "CA/40", "label": "CA/40" },
+        { "key": "Q1/30", "label": "Q1/30" },
+        { "key": "Q2/30", "label": "Q2/30" },
+        { "key": "Q3/30", "label": "Q3/30" },
+        { "key": "Total/90", "label": "Total/90" },
+        { "key": "Total/60", "label": "Total/60" },
+        { "key": "Total/100", "label": "Total/100" }
+      ]
+    }
+  ]
+}
